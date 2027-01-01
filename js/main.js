@@ -31,7 +31,7 @@
       note.textContent = "Applications closed on 15 January 2027. Selected candidates will be informed by 20 January 2027.";
     } else if (!url) {
       button.hidden = true;
-      note.textContent = "The application form link will appear here shortly. For questions, contact the course coordinators below.";
+      note.textContent = "The application form link will appear here shortly. For questions, write to cmtnih@gmail.com.";
     } else {
       button.hidden = false;
       note.textContent = "Opens a Google Form in a new tab.";
@@ -177,6 +177,29 @@
     // Print every day, not only the selected one
     window.addEventListener("beforeprint", function () { panels.forEach(function (p) { p.hidden = false; }); });
     window.addEventListener("afterprint", function () { pick(0); });
+  })();
+
+  /* ---------- Visitor counter: one count per browser per day ---------- */
+  (function () {
+    var c = cfg.counter;
+    if (!c || !window.fetch) return;
+    function show(n) {
+      $("#visitor-count").textContent = (c.startAt + n).toLocaleString("en-IN");
+      $("#visitors").hidden = false;
+    }
+    // Opening the page on your own computer shows the starting number and counts nothing
+    if (location.protocol === "file:" || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) { show(0); return; }
+
+    var today = new Date().toDateString(), seen = false;
+    try { seen = localStorage.getItem("cmt-visit") === today; } catch (e) { /* storage blocked */ }
+    fetch(c.url + (seen ? "/get/" : "/hit/") + c.name).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (typeof d.value !== "number") throw new Error("unexpected reply");
+      show(d.value);
+      try { localStorage.setItem("cmt-visit", today); } catch (e) { /* storage blocked */ }
+    }).catch(function (e) { console.warn("Visitor counter not available:", e.message); });
   })();
 
   /* ---------- Mobile menu ---------- */
