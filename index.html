@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Climate Modeller’s Toolkit for Water Resource Management | NIH Roorkee, 8–12 February 2027</title>
+  <meta name="description" content="Five-day, in-person training course at the National Institute of Hydrology, Roorkee, 8–12 February 2027. Free registration for selected participants, except those from industry. 25 seats. Apply by 15 January 2027.">
+  <meta property="og:title" content="Climate Modeller’s Toolkit for Water Resource Management">
+  <meta property="og:description" content="Five-day training course at NIH Roorkee, 8–12 February 2027. Apply by 15 January 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/share.jpg">
+  <meta name="theme-color" content="#0a2342">
+  <link rel="icon" href="assets/img/nih-logo.png">
+  <link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#main">
+      <img class="emblem" src="assets/img/state-emblem.png" width="141" height="213" alt="State Emblem of India">
+      <img src="assets/img/nih-logo.png" width="188" height="232" alt="NIH logo">
+      <span><strong>National Institute of Hydrology, Roorkee</strong>
+        <span class="ministry"><span lang="hi">जल शक्ति मंत्रालय</span>, Ministry of Jal Shakti, Government of India</span></span>
+    </a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <a href="#why">Why attend</a>
+      <a href="#free">What is free</a>
+      <a href="#who">Who can apply</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#contact">Contact</a>
+      <a class="button" data-apply href="#apply">Apply now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-text">
+      <h1 id="title">Climate Modeller’s Toolkit <span>for Water Resource Management</span></h1>
+      <p class="hero-sum">A five-day, in-person training course. Learn to take climate data from a global grid cell down to your own river basin, with hands-on CDO, GrADS and Python.</p>
+      <dl class="hero-facts">
+        <dt>When</dt><dd>8–12 February 2027, Monday to Friday</dd>
+        <dt>Where</dt><dd>NIH, Roorkee, Uttarakhand</dd>
+        <dt>Fee</dt><dd>Free for selected participants, except those from industry</dd>
+        <dt>Seats</dt><dd>25</dd>
+      </dl>
+      <div class="hero-cta">
+        <a class="button" data-apply href="#apply">Apply now</a>
+        <p>Last date 15 January 2027<br><strong data-days-left></strong></p>
+      </div>
+    </div>
+    <div class="viewer">
+      <img id="terrain-img" src="assets/img/basin.jpg" width="960" height="960" alt="Illustrated mountain terrain with a river basin outlined in orange">
+      <canvas id="terrain" width="960" height="960" aria-hidden="true" hidden></canvas>
+      <div class="viewer-panel" id="scales" hidden>
+        <div class="scales" role="group" aria-label="Choose a grid spacing">
+          <button type="button" data-scale>Global <span>~100 km</span></button>
+          <button type="button" data-scale>Regional <span>~25 km</span></button>
+          <button type="button" data-scale>Downscaled <span>~5 km</span></button>
+          <button type="button" data-scale>Basin <span>full detail</span></button>
+        </div>
+        <div class="viewer-foot">
+          <p><span id="scale-caption"></span> Synthetic terrain, for illustration.</p>
+          <button type="button" id="play-button">Pause</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dates" aria-label="Key dates">
+    <ol class="wrap">
+      <li><strong>15 January 2027</strong><span>Friday. Last date to submit the form</span></li>
+      <li><strong>20 January 2027</strong><span>Wednesday. Selected candidates informed by this date</span></li>
+      <li><strong>8–12 February 2027</strong><span>Monday to Friday. Course at NIH Roorkee</span></li>
+    </ol>
+  </section>
+
+  <section class="section" id="why">
+    <div class="wrap why">
+      <div>
+        <h2>Why attend</h2>
+        <p class="lead">Climate projections come on coarse global grids. Water decisions are made basin by basin. This course teaches the steps in between.</p>
+        <figure>
+          <img src="assets/img/model-domains.jpg" width="818" height="326" loading="lazy" alt="Two maps showing regional climate model domains covering South Asia and the Indian Ocean">
+          <figcaption>Regional climate model domains</figcaption>
+        </figure>
+      </div>
+      <ul class="reasons">
+        <li><h3>You work with the data yourself</h3><p>CDO and GrADS on Day 1, then NumPy, Pandas, Matplotlib and Xarray on Days 3 and 4, on your own laptop.</p></li>
+        <li><h3>You can start without Python</h3><p>No prior Python experience is needed. The sessions begin with syntax, loops and functions.</p></li>
+        <li><h3>You learn from people who do this work</h3><p>Practising scientists take all the sessions.</p></li>
+        <li><h3>You see where the data leads</h3><p>The week ends with hydrological assessment, drought under a changing climate, and two NIH tools: NIH-WISDOM and NIH-DHARA.</p></li>
+        <li><h3>You are one of 25</h3><p>The group is small, and participants come from government, academia, R&amp;D organisations and industry.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--mist" id="offer">
+    <div class="wrap">
+      <h2>What the course offers</h2>
+      <table class="offer">
+        <thead><tr><th scope="col">Topic</th><th scope="col">What is covered</th><th scope="col">When</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Climate models and projections</th><td>Climate change, climate model projections, and global-to-regional modelling</td><td>Day 1</td></tr>
+          <tr><th scope="row">Climate data processing</th><td>Hands-on pre-processing with CDO and GrADS</td><td>Day 1</td></tr>
+          <tr><th scope="row">Reanalysis and climate services</th><td>Reanalysis fundamentals and products, and the climate services of IMD</td><td>Day 2</td></tr>
+          <tr><th scope="row">Rainfall persistence</th><td>Wet- and dry-spell analysis, in a three-hour session</td><td>Day 2</td></tr>
+          <tr><th scope="row">Downscaling</th><td>Downscaling approaches, then statistical downscaling methods and applications</td><td>Days 1 and 3</td></tr>
+          <tr><th scope="row">Python for climate data</th><td>Basics, NumPy, Pandas, Matplotlib, and NetCDF files with Xarray</td><td>Days 3 and 4</td></tr>
+          <tr><th scope="row">Hydrological modelling and application</th><td>Modelling concepts, using climate model outputs in hydrological assessment, and drought</td><td>Days 3 and 5</td></tr>
+          <tr><th scope="row">NIH tools</th><td>NIH-WISDOM for decision support and NIH-DHARA for design hydrology</td><td>Day 5</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" id="free">
+    <div class="wrap">
+      <h2>What is free, and what is not</h2>
+      <p class="lead">Registration is free for selected participants, but not for those from industry. Travel is your own responsibility.</p>
+      <div class="ledger">
+        <div class="free">
+          <h3>Complimentary from NIH</h3>
+          <dl>
+            <div><dt>Registration</dt><dd>Free for selected participants, except those from industry.</dd></div>
+            <div><dt>Accommodation</dt><dd>A place in the NIH guest house, on sharing basis.</dd></div>
+            <div><dt>Lunch and tea</dt><dd>Working lunch and session tea on all five days, with high tea at the opening and closing.</dd></div>
+            <div><dt>Field visit</dt><dd>Thursday afternoon, with transport and refreshments.</dd></div>
+            <div><dt>Registration kit</dt><dd>Bag, writing pad, pen and pen drive, subject to availability.</dd></div>
+            <div><dt>Certificate</dt><dd>Given at the valedictory session on Friday.</dd></div>
+          </dl>
+        </div>
+        <div class="pay">
+          <h3>You arrange yourself</h3>
+          <ul>
+            <li><strong>All travel</strong>No travel support is given. TA/DA is not admissible.</li>
+            <li><strong>Registration fee, if you are from industry</strong>Registration is not free for industry participants. Contact the course coordinators for details.</li>
+            <li><strong>A laptop</strong>Bring your own for the hands-on sessions.</li>
+            <li><strong>Other meals and expenses</strong>Only working lunch and tea are provided.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mist" id="who">
+    <div class="wrap who">
+      <div>
+        <h2>Who should attend</h2>
+        <p class="lead">People who work on water, or study it, and need to use climate data with confidence.</p>
+        <h3 class="checks-title">Before you apply, check that</h3>
+        <ul class="checks">
+          <li>you can be in Roorkee for all five days, as the course is in person only</li>
+          <li>you can arrange and pay for your own travel</li>
+          <li>you have a laptop to bring</li>
+        </ul>
+      </div>
+      <dl>
+        <div><dt>Central and State government officials</dt><dd>You plan or manage water resources and need to read climate projections critically.</dd></div>
+        <div><dt>Field engineers</dt><dd>You work with rainfall, runoff or design values and want to account for a changing climate.</dd></div>
+        <div><dt>Faculty and scientists</dt><dd>You teach or do research at an academic institution or R&amp;D organisation.</dd></div>
+        <div><dt>Research scholars and students</dt><dd>You want working skills in climate data and Python for your thesis or studies.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="schedule">
+    <div class="wrap">
+      <h2>Five-day schedule</h2>
+      <div class="tabs" id="day-tabs" aria-label="Course days" hidden>
+        <button type="button" id="tab-1" aria-controls="day-1"><strong>Day 1</strong>Mon, 8 Feb</button>
+        <button type="button" id="tab-2" aria-controls="day-2"><strong>Day 2</strong>Tue, 9 Feb</button>
+        <button type="button" id="tab-3" aria-controls="day-3"><strong>Day 3</strong>Wed, 10 Feb</button>
+        <button type="button" id="tab-4" aria-controls="day-4"><strong>Day 4</strong>Thu, 11 Feb</button>
+        <button type="button" id="tab-5" aria-controls="day-5"><strong>Day 5</strong>Fri, 12 Feb</button>
+      </div>
+      <div class="day" id="day-1" aria-labelledby="tab-1">
+        <p class="day-date">Day 1, Monday, 8 February</p>
+        <h3>Climate projections and data tools</h3>
+        <ol class="sessions">
+          <li class="session session--event"><span class="session-time">09:30–10:00</span><div><p class="session-topic">Registration</p></div></li>
+          <li class="session session--event"><span class="session-time">10:00–10:30</span><div><p class="session-topic">Inauguration and course overview</p></div></li>
+          <li class="session session--break"><span class="session-time">10:30–11:00</span><div><p class="session-topic">High tea</p></div></li>
+          <li class="session session--talk"><span class="session-time">11:00–12:00</span><div><p class="session-topic">Climate change and climate model projections</p></div></li>
+          <li class="session session--talk"><span class="session-time">12:00–13:00</span><div><p class="session-topic">Global-to-regional climate modelling: downscaling approaches and applications (Part I)</p></div></li>
+          <li class="session session--break"><span class="session-time">13:00–14:00</span><div><p class="session-topic">Lunch</p></div></li>
+          <li class="session session--talk"><span class="session-time">14:00–15:00</span><div><p class="session-topic">Global-to-regional climate modelling: downscaling approaches and applications (Part II)</p></div></li>
+          <li class="session session--hands-on"><span class="session-time">15:00–16:00</span><div><p class="session-topic">Climate data pre-processing using CDO and GrADS (Part I)<span class="tag">Hands-on</span></p></div></li>
+          <li class="session session--break"><span class="session-time">16:00–16:30</span><div><p class="session-topic">Tea break</p></div></li>
+          <li class="session session--hands-on"><span class="session-time">16:30–17:30</span><div><p class="session-topic">Climate data pre-processing using CDO and GrADS (Part II)<span class="tag">Hands-on</span></p></div></li>
+        </ol>
+      </div>
+      <div class="day" id="day-2" aria-labelledby="tab-2">
+        <p class="day-date">Day 2, Tuesday, 9 February</p>
+        <h3>Reanalysis, IMD climate services and rainfall spells</h3>
+        <ol class="sessions">
+          <li class="session session--talk"><span class="session-time">09:30–11:00</span><div><p class="session-topic">Reanalysis data: fundamentals, products and conceptual framework</p></div></li>
+          <li class="session session--break"><span class="session-time">11:00–11:15</span><div><p class="session-topic">Tea</p></div></li>
+          <li class="session session--talk"><span class="session-time">11:15–13:00</span><div><p class="session-topic">Climate services of the India Meteorological Department (IMD)</p></div></li>
+          <li class="session session--break"><span class="session-time">13:00–14:00</span><div><p class="session-topic">Lunch</p></div></li>
+          <li class="session session--talk"><span class="session-time">14:00–17:00</span><div><p class="session-topic">Understanding rainfall persistence through wet- and dry-spell analysis</p></div></li>
+        </ol>
+      </div>
+      <div class="day" id="day-3" aria-labelledby="tab-3">
+        <p class="day-date">Day 3, Wednesday, 10 February</p>
+        <h3>Statistical downscaling, hydrological modelling and first Python</h3>
+        <ol class="sessions">
+          <li class="session session--talk"><span class="session-time">09:30–11:00</span><div><p class="session-topic">Statistical downscaling: concepts, methods and applications</p></div></li>
+          <li class="session session--break"><span class="session-time">11:00–11:15</span><div><p class="session-topic">Tea</p></div></li>
+          <li class="session session--talk"><span class="session-time">11:15–13:00</span><div><p class="session-topic">Hydrological modelling: concepts, methods and applications</p></div></li>
+          <li class="session session--break"><span class="session-time">13:00–14:00</span><div><p class="session-topic">Lunch</p></div></li>
+          <li class="session session--hands-on"><span class="session-time">14:00–15:30</span><div><p class="session-topic">Introduction to Python programming: syntax, loops and functions<span class="tag">Hands-on</span></p></div></li>
+          <li class="session session--hands-on"><span class="session-time">15:30–17:00</span><div><p class="session-topic">Python for climate data handling: NumPy and Pandas<span class="tag">Hands-on</span></p></div></li>
+        </ol>
+      </div>
+      <div class="day" id="day-4" aria-labelledby="tab-4">
+        <p class="day-date">Day 4, Thursday, 11 February</p>
+        <h3>Mapping and NetCDF in Python, then the field visit</h3>
+        <ol class="sessions">
+          <li class="session session--hands-on"><span class="session-time">09:30–11:00</span><div><p class="session-topic">Scientific data visualisation in Python using Matplotlib<span class="tag">Hands-on</span></p></div></li>
+          <li class="session session--break"><span class="session-time">11:00–11:15</span><div><p class="session-topic">Tea</p></div></li>
+          <li class="session session--hands-on"><span class="session-time">11:15–13:00</span><div><p class="session-topic">Working with NetCDF climate data using Xarray<span class="tag">Hands-on</span></p></div></li>
+          <li class="session session--break"><span class="session-time">13:00–14:00</span><div><p class="session-topic">Lunch</p></div></li>
+          <li class="session session--field"><span class="session-time">14:00–17:30</span><div><p class="session-topic">Field visit</p></div></li>
+        </ol>
+      </div>
+      <div class="day" id="day-5" aria-labelledby="tab-5">
+        <p class="day-date">Day 5, Friday, 12 February</p>
+        <h3>Applying climate data to water decisions</h3>
+        <ol class="sessions">
+          <li class="session session--talk"><span class="session-time">09:30–11:00</span><div><p class="session-topic">Applying climate model outputs in hydrological assessment</p></div></li>
+          <li class="session session--break"><span class="session-time">11:00–11:15</span><div><p class="session-topic">Tea</p></div></li>
+          <li class="session session--talk"><span class="session-time">11:15–13:00</span><div><p class="session-topic">NIH-WISDOM: decision support for water resources management</p></div></li>
+          <li class="session session--break"><span class="session-time">13:00–14:00</span><div><p class="session-topic">Lunch</p></div></li>
+          <li class="session session--talk"><span class="session-time">14:00–15:00</span><div><p class="session-topic">Characterising and assessing drought under changing climate</p></div></li>
+          <li class="session session--talk"><span class="session-time">15:00–16:00</span><div><p class="session-topic">NIH-DHARA: a web-based design hydrology tool</p></div></li>
+          <li class="session session--event"><span class="session-time">16:00–16:30</span><div><p class="session-topic">Valedictory session and certificate distribution</p></div></li>
+          <li class="session session--break"><span class="session-time">16:30–17:00</span><div><p class="session-topic">High tea</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section apply" id="apply">
+    <div class="wrap apply-grid">
+      <div>
+        <h2>How to apply</h2>
+        <ol class="steps">
+          <li><h3>Fill in the form</h3><p>Submit it by 15 January 2027. You will be asked about your work or study, your experience with the tools, and whether you need accommodation.</p></li>
+          <li><h3>Wait for the result</h3><p>Selected candidates will be informed by 20 January 2027. Please do not book travel before you hear from NIH.</p></li>
+          <li><h3>Come to Roorkee</h3><p>Registration opens at 09:30 on Monday, 8 February 2027. Bring your laptop.</p></li>
+        </ol>
+      </div>
+      <div class="apply-box">
+        <p>Last date to apply</p>
+        <p class="big">15 January 2027</p>
+        <p><strong data-days-left></strong></p>
+        <a class="button" id="form-button" data-apply href="#apply" hidden>Open the application form</a>
+        <p id="form-note">Contact the course coordinators below for the application form.</p>
+        <a class="cal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Last%20date%20to%20apply%3A%20Climate%20Modeller%E2%80%99s%20Toolkit%2C%20NIH%20Roorkee&amp;dates=20270115/20270116&amp;details=Selected%20candidates%20will%20be%20informed%20by%2020%20January%202027.%20Course%3A%208%E2%80%9312%20February%202027.">Add the deadline to Google Calendar</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="questions">
+    <div class="wrap faq">
+      <h2>Common questions</h2>
+      <div>
+        <details open><summary>Will NIH pay for my travel?</summary><p>No. TA/DA is not admissible to any participant. You, or the organisation that sends you, must cover travel to and from Roorkee.</p></details>
+        <details><summary>Is there any fee?</summary><p>Registration is free for selected participants. It is not free for participants from industry, who should contact the course coordinators for fee details.</p></details>
+        <details><summary>Will I get a room to myself?</summary><p>Accommodation in the NIH guest house is on sharing basis. Tell us in the form if you need it. Confirm arrival and departure dates with the coordinators once you are selected.</p></details>
+        <details><summary>Do I need to know Python, CDO or GrADS?</summary><p>No prior Python experience is needed. Python is taught from the basics on Day 3, and CDO and GrADS are taught on Day 1.</p></details>
+        <details><summary>Can I attend online?</summary><p>No. The course is held only in person at NIH Roorkee.</p></details>
+        <details><summary>Has this course been held before?</summary><p>Yes. An earlier edition took place at NIH Roorkee on 2–6 February 2026, sponsored by the National Water Mission.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mist" id="contact">
+    <div class="wrap">
+      <h2>Contact and venue</h2>
+      <div class="venue">
+        <div>
+          <h3>Patron</h3>
+          <div class="people">
+            <p><strong>Dr. Y. R. S. Rao</strong>Director, NIH</p>
+          </div>
+          <h3>Convenor</h3>
+          <div class="people">
+            <p><strong>Dr. Surjeet Singh</strong>Scientist-G and Head, C4S</p>
+          </div>
+          <h3>Course coordinators</h3>
+          <p class="note">Please send all questions to the coordinators only.</p>
+          <div class="people">
+            <p><strong>Dr. Kuldeep Sharma</strong>Scientist-C, C4S<br><a href="mailto:kuldeep.nihr@gov.in">kuldeep.nihr@gov.in</a><br><a href="tel:+911332249251">01332-249251</a></p>
+            <p><strong>Dr. Deepak Singh Bisht</strong>Scientist-C, C4S<br><a href="mailto:dsbisht.nihr@gov.in">dsbisht.nihr@gov.in</a><br><a href="tel:+911332249234">01332-249234</a></p>
+          </div>
+          <address>
+            <strong>Venue</strong><br>National Institute of Hydrology, Jal Vigyan Bhawan, Roorkee 247667, Uttarakhand<br>
+            <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=National%20Institute%20of%20Hydrology%2C%20Roorkee%2C%20Uttarakhand%20247667">Get directions in Google Maps</a></address>
+        </div>
+        <div>
+          <img class="campus" src="assets/img/nih-campus.jpg" width="1062" height="372" loading="lazy" alt="Aerial view of the NIH building in Roorkee">
+          <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map showing the National Institute of Hydrology, Roorkee" src="https://www.google.com/maps?q=National%20Institute%20of%20Hydrology%2C%20Roorkee%2C%20Uttarakhand%20247667&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <div>Organised by the Centre for Cryosphere and Climate Change Studies (C4S), National Institute of Hydrology, Roorkee. Department of Water Resources, River Development and Ganga Rejuvenation, Ministry of Jal Shakti, Government of India.</div>
+    <div><a href="https://www.nihroorkee.gov.in">www.nihroorkee.gov.in</a><br><a href="tel:+911332249201">+91-1332-249201</a></div>
+  </div>
+</footer>
+</body>
+</html>

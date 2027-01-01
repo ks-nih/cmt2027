@@ -1,0 +1,214 @@
+{
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-02-08",
+      "label": "Monday, 8 February",
+      "title": "Climate projections and data tools",
+      "sessions": [
+        {
+          "time": "09:30–10:00",
+          "topic": "Registration",
+          "type": "event"
+        },
+        {
+          "time": "10:00–10:30",
+          "topic": "Inauguration and course overview",
+          "type": "event"
+        },
+        {
+          "time": "10:30–11:00",
+          "topic": "High tea",
+          "type": "break"
+        },
+        {
+          "time": "11:00–12:00",
+          "topic": "Climate change and climate model projections",
+          "type": "talk"
+        },
+        {
+          "time": "12:00–13:00",
+          "topic": "Global-to-regional climate modelling: downscaling approaches and applications (Part I)",
+          "type": "talk"
+        },
+        {
+          "time": "13:00–14:00",
+          "topic": "Lunch",
+          "type": "break"
+        },
+        {
+          "time": "14:00–15:00",
+          "topic": "Global-to-regional climate modelling: downscaling approaches and applications (Part II)",
+          "type": "talk"
+        },
+        {
+          "time": "15:00–16:00",
+          "topic": "Climate data pre-processing using CDO and GrADS (Part I)",
+          "type": "hands-on"
+        },
+        {
+          "time": "16:00–16:30",
+          "topic": "Tea break",
+          "type": "break"
+        },
+        {
+          "time": "16:30–17:30",
+          "topic": "Climate data pre-processing using CDO and GrADS (Part II)",
+          "type": "hands-on"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2027-02-09",
+      "label": "Tuesday, 9 February",
+      "title": "Reanalysis, IMD climate services and rainfall spells",
+      "sessions": [
+        {
+          "time": "09:30–11:00",
+          "topic": "Reanalysis data: fundamentals, products and conceptual framework",
+          "type": "talk"
+        },
+        {
+          "time": "11:00–11:15",
+          "topic": "Tea",
+          "type": "break"
+        },
+        {
+          "time": "11:15–13:00",
+          "topic": "Climate services of the India Meteorological Department (IMD)",
+          "type": "talk"
+        },
+        {
+          "time": "13:00–14:00",
+          "topic": "Lunch",
+          "type": "break"
+        },
+        {
+          "time": "14:00–17:00",
+          "topic": "Understanding rainfall persistence through wet- and dry-spell analysis",
+          "type": "talk"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2027-02-10",
+      "label": "Wednesday, 10 February",
+      "title": "Statistical downscaling, hydrological modelling and first Python",
+      "sessions": [
+        {
+          "time": "09:30–11:00",
+          "topic": "Statistical downscaling: concepts, methods and applications",
+          "type": "talk"
+        },
+        {
+          "time": "11:00–11:15",
+          "topic": "Tea",
+          "type": "break"
+        },
+        {
+          "time": "11:15–13:00",
+          "topic": "Hydrological modelling: concepts, methods and applications",
+          "type": "talk"
+        },
+        {
+          "time": "13:00–14:00",
+          "topic": "Lunch",
+          "type": "break"
+        },
+        {
+          "time": "14:00–15:30",
+          "topic": "Introduction to Python programming: syntax, loops and functions",
+          "type": "hands-on"
+        },
+        {
+          "time": "15:30–17:00",
+          "topic": "Python for climate data handling: NumPy and Pandas",
+          "type": "hands-on"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2027-02-11",
+      "label": "Thursday, 11 February",
+      "title": "Mapping and NetCDF in Python, then the field visit",
+      "sessions": [
+        {
+          "time": "09:30–11:00",
+          "topic": "Scientific data visualisation in Python using Matplotlib",
+          "type": "hands-on"
+        },
+        {
+          "time": "11:00–11:15",
+          "topic": "Tea",
+          "type": "break"
+        },
+        {
+          "time": "11:15–13:00",
+          "topic": "Working with NetCDF climate data using Xarray",
+          "type": "hands-on"
+        },
+        {
+          "time": "13:00–14:00",
+          "topic": "Lunch",
+          "type": "break"
+        },
+        {
+          "time": "14:00–17:30",
+          "topic": "Field visit",
+          "type": "field"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2027-02-12",
+      "label": "Friday, 12 February",
+      "title": "Applying climate data to water decisions",
+      "sessions": [
+        {
+          "time": "09:30–11:00",
+          "topic": "Applying climate model outputs in hydrological assessment",
+          "type": "talk"
+        },
+        {
+          "time": "11:00–11:15",
+          "topic": "Tea",
+          "type": "break"
+        },
+        {
+          "time": "11:15–13:00",
+          "topic": "NIH-WISDOM: decision support for water resources management",
+          "type": "talk"
+        },
+        {
+          "time": "13:00–14:00",
+          "topic": "Lunch",
+          "type": "break"
+        },
+        {
+          "time": "14:00–15:00",
+          "topic": "Characterising and assessing drought under changing climate",
+          "type": "talk"
+        },
+        {
+          "time": "15:00–16:00",
+          "topic": "NIH-DHARA: a web-based design hydrology tool",
+          "type": "talk"
+        },
+        {
+          "time": "16:00–16:30",
+          "topic": "Valedictory session and certificate distribution",
+          "type": "event"
+        },
+        {
+          "time": "16:30–17:00",
+          "topic": "High tea",
+          "type": "break"
+        }
+      ]
+    }
+  ]
+}
